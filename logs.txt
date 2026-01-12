@@ -1,0 +1,9 @@
+[INFO] SecureTask API starting...
+[INFO] Tomcat started on port 8080
+[INFO] JWT Authentication Filter initialized
+[INFO] User registered successfully
+[INFO] User logged in successfully
+[INFO] Task created successfully
+[INFO] Task updated successfully
+[INFO] Task deleted successfully
+[INFO] Application running normally
